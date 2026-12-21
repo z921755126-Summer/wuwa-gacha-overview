@@ -1,5 +1,12 @@
 {
-  "revision": 1,
+  "revision": 2,
+  "release": {
+    "version": "1.2.1",
+    "size": 24893617,
+    "url": "https://github.com/z921755126-Summer/wuwa-gacha-updates/releases/download/v1.2.1/WuwaGacha.exe",
+    "sha256": "5c3002061b2102aa9812bff7b80ac5e2491c3ebc453c91f37c5b240b3d4d4cd0",
+    "signature": "Ld45mi3EQKdgiLLIwU+UZKSPPlMnK6kxBEVz7yOKdiXdk0tTlosbhcJuV8pc7P8U1Bq56zDPyv9LabErGC1oBA=="
+  },
   "versions": [
     ["1.0", "鸣潮往复，文明不屈", "2024-05-23"],
     ["1.1", "往岁乘霄醒惊蛰", "2024-06-28"],
