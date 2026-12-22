@@ -1,11 +1,11 @@
 {
-  "revision": 4,
+  "revision": 5,
   "release": {
-    "version": "1.4.0",
-    "size": 25267449,
-    "url": "https://github.com/z921755126-Summer/wuwa-gacha-overview/releases/download/v1.4.0/WuwaGacha.exe",
-    "sha256": "5dcc8e4625f4561fbc737700edb12355841e1a4ef055490c4b732b28c648d4f6",
-    "signature": "7PKw1yKJIfWl4lNfKtjMNG+hZpQ7l6bD/vLWhiqeVLP2fri81MMPOWkUjtuT5jKeO6nPg92diDUGOcbN7CniAA=="
+    "version": "1.5.0",
+    "size": 31536166,
+    "url": "https://github.com/z921755126-Summer/wuwa-gacha-overview/releases/download/v1.5.0/WuwaGacha.exe",
+    "sha256": "745a707c2d858f4629b5254dd2b801849912dfe89f9683fca4db200d1c5c4972",
+    "signature": "T1rYuzX1FuPNQPezXSJ/Fuu6aNuL9/GBm2Dr2PDsuJAMNNHQFTmZjeZip2HggF2IVUihCV5y6w825+ARiCu/AA=="
   },
   "versions": [
     ["1.0", "鸣潮往复，文明不屈", "2024-05-23"],
